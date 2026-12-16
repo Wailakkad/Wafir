@@ -1,0 +1,6 @@
+{
+  "name": "TijaraDesk — Gestion Commerciale Maroc",
+  "description": "Plateforme SaaS de gestion commerciale, caisse POS, stock et crédit client pour commerçants et grossistes au Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
