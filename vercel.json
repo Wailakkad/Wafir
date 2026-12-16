@@ -6,6 +6,7 @@
   "outputDirectory": "dist",
   "functions": {
     "api/server.ts": {
+      "installCommand": "npm install --legacy-peer-deps",
       "includeFiles": "{migrations/*.sql,data/uploads/*}"
     }
   },
